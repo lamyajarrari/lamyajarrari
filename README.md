@@ -1,8 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=12,20,24,30&text=Lamya%20Jarrari&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Student%20|%20Full%20Stack%20Developer%20|%20AI%20%26%20Data%20Enthusiast&descAlignY=55"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=12,20,24,30&text=Lamya%20Jarrari&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Student%20|%20Full%20Stack%20Developer%20|%20AI%20%26%20Data%20Enthusiast&descAlignY=58"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+Profile;Building+Modern+Web+Applications;Artificial+Intelligence+Projects;Power+BI+%7C+Data+Analytics;Always+Learning+Something+New"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile;Software+Engineering+Student;Full+Stack+Developer;Artificial+Intelligence+Projects;Power+BI+%7C+SQL+%7C+Python;Always+Learning+New+Technologies"/>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=lamyajarrari&style=for-the-badge&color=blue"/>
 
 </div>
 
@@ -10,32 +14,31 @@
 
 <table>
 <tr>
+
 <td width="55%">
 
 # About Me
 
-I'm a Master's student in **Software Engineering** passionate about building modern applications, intelligent systems and data-driven solutions.
+I'm **Lamya Jarrari**, a Master's Student in **Software Engineering** passionate about developing innovative software solutions, intelligent systems and modern web applications.
 
 ### Current Focus
 
 - Full Stack Development
 - Artificial Intelligence
-- Spring Boot
-- React & Next.js
-- MERN Stack
-- Power BI
+- Data Analytics
+- Business Intelligence
 - Machine Learning
+- DevOps
 
-### Currently Working On
+### Currently Learning
 
-- Blood Donation AI
-- WasteFood Management System
-- CyberQuest
-- DiaCare Platform
+- Spring Boot
+- Docker
+- Kubernetes
+- Machine Learning
+- Cloud Computing
 
-### Location
-
-Agadir, Morocco
+📍 Agadir, Morocco
 
 </td>
 
@@ -50,7 +53,7 @@ Agadir, Morocco
 
 ---
 
-# Connect
+# Connect With Me
 
 <p align="center">
 
@@ -70,11 +73,15 @@ Agadir, Morocco
 
 ---
 
-# Technologies
+# Technologies & Tools
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,react,nextjs,nodejs,express,js,php,mysql,mongodb,git,github,docker,aws,tailwind,vscode,postman"/>
+<img src="https://skillicons.dev/icons?i=java,spring,python,pycharm,react,nextjs,nodejs,express,js,php,html,css,mysql,postgres,mongodb,git,github,docker,aws,vscode,tailwind,postman"/>
+
+<br><br>
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=powerbi,excel,word,powerpoint,sharepoint"/>
 
 </p>
 
@@ -82,13 +89,33 @@ Agadir, Morocco
 
 # Featured Projects
 
-| Project | Description |
-|----------|-------------|
-| **Blood Donation AI** | AI-powered blood donation platform using MERN Stack & Google Gemini. |
-| **WasteFood Management System** | Food donation platform built with React, Spring Boot and Java RMI. |
-| **CyberQuest** | Educational cybersecurity game developed with Python and gamification. |
-| **DiaCare** | Dialysis monitoring platform built with Next.js, Prisma and MySQL. |
-| **Power BI Dashboards** | Interactive dashboards for business intelligence and analytics. |
+### Blood Donation AI
+
+AI-powered blood donation platform built with **MERN Stack** and **Google Gemini AI**.
+
+---
+
+### WasteFood Management System
+
+Food donation platform developed using **React**, **Spring Boot**, **Java RMI**, **MySQL** and Microservices Architecture.
+
+---
+
+### CyberQuest
+
+Educational Cybersecurity Game developed with **Python**, using gamification to simplify cybersecurity learning.
+
+---
+
+### DiaCare
+
+Healthcare platform for dialysis monitoring developed using **Next.js**, **Prisma** and **MySQL**.
+
+---
+
+### Business Intelligence Dashboards
+
+Interactive dashboards developed using **Power BI**, **SQL**, **Python** and Excel.
 
 ---
 
@@ -104,7 +131,7 @@ Agadir, Morocco
 
 ---
 
-# Contribution Streak
+# GitHub Streak
 
 <p align="center">
 
@@ -114,7 +141,7 @@ Agadir, Morocco
 
 ---
 
-# Activity Graph
+# Contribution Graph
 
 <p align="center">
 
@@ -124,11 +151,11 @@ Agadir, Morocco
 
 ---
 
-# GitHub Trophies
+# GitHub Achievements
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=lamyajarrari&theme=algolia&no-frame=true&margin-w=15&row=1&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=lamyajarrari&theme=algolia&no-frame=true&row=1&column=6"/>
 
 </p>
 
@@ -138,7 +165,7 @@ Agadir, Morocco
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=lamyajarrari&style=for-the-badge&color=blue"/>
+<img src="https://komarev.com/ghpvc/?username=lamyajarrari&label=Profile+Views&style=for-the-badge&color=0E75B6"/>
 
 </p>
 
@@ -146,7 +173,7 @@ Agadir, Morocco
 
 <div align="center">
 
-### "Code • Learn • Build • Improve"
+### "Learning • Building • Innovating"
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=12,20,24,30"/>
 
