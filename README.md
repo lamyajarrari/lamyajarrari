@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Lamya Jarrari</h1>
-<h3 align="center">Software Engineering Student | Full Stack Developer | AI & Data Enthusiast</h3>
+<h3 align="center">Software Engineering Student | Full Stack Developer | AI </h3>
 
 <p align="center">
   Passionate about building modern web applications, AI solutions and data-driven projects.
@@ -19,3 +19,10 @@
 - 📊 Data Analytics & Power BI
 - 🌱 Currently learning Spring Boot, DevOps and Machine Learning
 - 📍 Agadir, Morocco
+## 💻 Languages & Tools
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,js,php,html,css,react,nextjs,nodejs,express,spring,mysql,mongodb,git,github,docker,aws,vscode,tailwind" />
+
+</p>
