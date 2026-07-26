@@ -1,12 +1,14 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=12,20,24,30&text=Lamya%20Jarrari&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Student%20|%20Full%20Stack%20Developer%20|%20AI%20%26%20Data%20Enthusiast&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=260&amp;color=gradient&amp;customColorList=12,20,24,30&amp;text=Lamya%20Jarrari&amp;fontSize=58&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Software%20Engineering%20Student%20|%20Full%20Stack%20Developer%20|%20AI%20%26%20Data%20Enthusiast&amp;descAlignY=58"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile;Software+Engineering+Student;Full+Stack+Developer;Artificial+Intelligence+Projects;Power+BI+%7C+SQL+%7C+Python;Always+Learning+New+Technologies"/>
+<br><br>
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&amp;weight=600&amp;size=28&amp;duration=3500&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Welcome+to+my+GitHub+Profile;Software+Engineering+Student;Full+Stack+Developer;Artificial+Intelligence+Projects;Power+BI+%7C+SQL+%7C+Python;Always+Learning+New+Technologies"/>
 
-<img src="https://komarev.com/ghpvc/?username=lamyajarrari&style=for-the-badge&color=blue"/>
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=lamyajarrari&amp;style=for-the-badge&amp;color=blue"/>
 
 </div>
 
