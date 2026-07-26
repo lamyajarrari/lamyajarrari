@@ -1,14 +1,8 @@
 <div align="center">
 
-# Lamya Jarrari
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=12,20,24,30&text=Lamya%20Jarrari&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Student%20|%20Full%20Stack%20Developer%20|%20AI%20%26%20Data%20Enthusiast&descAlignY=55"/>
 
-### Software Engineering Student • Full Stack Developer • AI & Data Enthusiast
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&repeat=true&width=850&lines=Welcome+to+my+GitHub+Profile;Building+Modern+Web+Applications;Artificial+Intelligence+Projects;Power+BI+%7C+Data+Analytics;Always+Learning+Something+New"/>
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=lamyajarrari&style=for-the-badge&color=blue"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+Profile;Building+Modern+Web+Applications;Artificial+Intelligence+Projects;Power+BI+%7C+Data+Analytics;Always+Learning+Something+New"/>
 
 </div>
 
@@ -16,34 +10,38 @@
 
 <table>
 <tr>
-
 <td width="55%">
 
-## About Me
+# About Me
 
-Master's Student in Software Engineering.
+I'm a Master's student in **Software Engineering** passionate about building modern applications, intelligent systems and data-driven solutions.
 
-Passionate about building scalable web applications and intelligent systems.
+### Current Focus
 
-Currently working with:
-
-- Java
+- Full Stack Development
+- Artificial Intelligence
 - Spring Boot
-- React
-- Next.js
-- Python
+- React & Next.js
 - MERN Stack
 - Power BI
+- Machine Learning
 
-Currently learning DevOps, Docker and Machine Learning.
+### Currently Working On
 
-Based in Agadir, Morocco.
+- Blood Donation AI
+- WasteFood Management System
+- CyberQuest
+- DiaCare Platform
+
+### Location
+
+Agadir, Morocco
 
 </td>
 
 <td width="45%">
 
-<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<img width="100%" src="https://media.tenor.com/GfSX-u7VGM4AAAAC/coding.gif"/>
 
 </td>
 
@@ -52,49 +50,49 @@ Based in Agadir, Morocco.
 
 ---
 
-## Connect
+# Connect
 
 <p align="center">
 
 <a href="https://www.linkedin.com/in/lamya-jarrari-437540283">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:lamyajarrari6@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://wa.me/212706106639">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp"/>
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 </p>
 
 ---
 
-## Technologies
+# Technologies
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,spring,react,nextjs,nodejs,express,php,js,html,css,mysql,mongodb,git,github,docker,aws,tailwind,vscode"/>
+<img src="https://skillicons.dev/icons?i=java,spring,python,react,nextjs,nodejs,express,js,php,mysql,mongodb,git,github,docker,aws,tailwind,vscode,postman"/>
 
 </p>
 
 ---
 
-## Featured Projects
+# Featured Projects
 
-| Project | Stack |
-|---------|------|
-| Blood Donation AI | MERN • Gemini AI |
-| WasteFood Management System | React • Spring Boot • Java RMI |
-| CyberQuest | Python |
-| Dialysis Monitoring Platform | Next.js • Prisma • MySQL |
-| Power BI Dashboards | Power BI • SQL |
+| Project | Description |
+|----------|-------------|
+| **Blood Donation AI** | AI-powered blood donation platform using MERN Stack & Google Gemini. |
+| **WasteFood Management System** | Food donation platform built with React, Spring Boot and Java RMI. |
+| **CyberQuest** | Educational cybersecurity game developed with Python and gamification. |
+| **DiaCare** | Dialysis monitoring platform built with Next.js, Prisma and MySQL. |
+| **Power BI Dashboards** | Interactive dashboards for business intelligence and analytics. |
 
 ---
 
-## GitHub Analytics
+# GitHub Analytics
 
 <p align="center">
 
@@ -106,7 +104,7 @@ Based in Agadir, Morocco.
 
 ---
 
-## GitHub Streak
+# Contribution Streak
 
 <p align="center">
 
@@ -116,7 +114,7 @@ Based in Agadir, Morocco.
 
 ---
 
-## Contribution Graph
+# Activity Graph
 
 <p align="center">
 
@@ -126,11 +124,21 @@ Based in Agadir, Morocco.
 
 ---
 
-## Achievements
+# GitHub Trophies
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=lamyajarrari&theme=tokyonight&no-frame=true&row=1&column=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=lamyajarrari&theme=algolia&no-frame=true&margin-w=15&row=1&column=6"/>
+
+</p>
+
+---
+
+# Profile Views
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=lamyajarrari&style=for-the-badge&color=blue"/>
 
 </p>
 
@@ -138,6 +146,8 @@ Based in Agadir, Morocco.
 
 <div align="center">
 
-> *"Learning, Building and Improving Every Day."*
+### "Code • Learn • Build • Improve"
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=12,20,24,30"/>
 
 </div>
