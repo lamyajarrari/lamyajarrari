@@ -46,3 +46,29 @@
 
 <p align="center">
 </p>
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lamyajarrari&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lamyajarrari&layout=compact&theme=tokyonight&hide_border=true&border_radius=10"/>
+</p>
+## 🔥 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=lamyajarrari&theme=tokyonight&hide_border=true"/>
+</p>
+## 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=lamyajarrari&theme=tokyonight&no-frame=true&margin-w=15&row=1"/>
+</p>
+## 📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=lamyajarrari&theme=tokyo-night"/>
+</p>
+## 👀 Profile Views
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=lamyajarrari&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+</p>
