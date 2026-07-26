@@ -45,6 +45,4 @@
 </p>
 
 <p align="center">
-📧 <b>Email:</b> lamyajarrari6@gmail.com &nbsp;&nbsp;|&nbsp;&nbsp;
-📱 <b>Phone:</b> +212 706 106 639
 </p>
